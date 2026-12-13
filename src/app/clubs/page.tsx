@@ -17,12 +17,12 @@ const ECONOMICS_ROWS = [
   {
     label: "Existing Software",
     value:
-      "Keep MyCourts, ClubSpark, or your current setup. Carve out chosen quiet or visitor hours for Rally to fill without switching your back-office system.",
+      "Keep MyCourts or your current setup and allocate chosen quiet or visitor hours to Rally.",
   },
   {
     label: "Direct Settlement",
     value:
-      "100% direct Stripe Connect Standard settlement straight into your club's own bank account on every confirmed court booking.",
+      "100% direct Stripe Connect Standard payouts straight into your club bank account.",
   },
   {
     label: "Founding Pilot Fee",
@@ -32,32 +32,17 @@ const ECONOMICS_ROWS = [
   {
     label: "Club Credit Wallets",
     value:
-      "Optional closed-loop Club Credit Wallets (club-specific, non-transferable, never cross-club e-money) compress effective card fees from roughly 3.5% on £10.00 bookings toward roughly 1.9% on £50.00 top-ups, with £0.00 marginal card fee on credit bookings, splits, and refunds.",
+      "Optional closed-loop club credit reduces effective card fees from roughly 3.5% on £10.00 bookings toward 1.9% on £50.00 top-ups, with £0.00 fee on credit splits and refunds.",
   },
   {
-    label: "Member Roster Sync",
+    label: "Members and Tariffs",
     value:
-      "Upload your member CSV once for instant verification with strict one-account-per-membership-ID enforcement.",
+      "Upload your member CSV once with one-account-per-ID verification and an automated 100% Pricing Coverage Check.",
   },
   {
-    label: "Pricing Coverage Check",
+    label: "Multi-Sport Console",
     value:
-      "Automated 100% Pricing Coverage Check prevents unpriced schedule gaps across typical UK member (for example £10.00/hr) and visitor (for example £26.00/hr) tariffs.",
-  },
-  {
-    label: "Multi-Sport Day Sheet",
-    value:
-      "Live 30-second-synced Partner Day Sheet covering badminton, squash, tennis, table tennis, pickleball, and studios across 40, 60, 90, and 120 minute slots in DST-safe Europe/London time.",
-  },
-  {
-    label: "Reception and Court Blocks",
-    value:
-      "Record Reception Desk walk-in bookings directly and trigger one-click recurring court blocks with automatic 100% player refunds.",
-  },
-  {
-    label: "Treasurer CSV Exports",
-    value:
-      "Four clean accounting CSV exports covering gross bookings, direct Stripe payouts, Club Credit Wallet ledgers, and automated refunds.",
+      "Live Day Sheet across badminton, squash, tennis, table tennis, pickleball, and studios, plus Reception Desk walk-ins, one-click court blocks, and 4 accounting CSV exports.",
   },
 ];
 

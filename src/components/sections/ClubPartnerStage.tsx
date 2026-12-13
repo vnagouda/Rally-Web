@@ -217,7 +217,7 @@ export function ClubPartnerStage() {
             <div className="lg:col-span-3 flex flex-col gap-8 lg:gap-12 lg:text-right order-2 lg:order-1">
               <div className="flex flex-col lg:items-end gap-2">
                 <span className="corner-spec text-pure-alabaster">
-                  100% DIRECT STRIPE SETTLEMENT
+                  100% DIRECT STRIPE PAYOUTS
                 </span>
                 <div
                   ref={(el) => {
@@ -225,9 +225,6 @@ export function ClubPartnerStage() {
                   }}
                   className="w-full h-px bg-warm-apricot will-change-transform"
                 />
-                <span className="text-[12px] text-dark-muted">
-                  Direct to your club bank account
-                </span>
               </div>
 
               <div className="flex flex-col lg:items-end gap-2">
@@ -240,9 +237,6 @@ export function ClubPartnerStage() {
                   }}
                   className="w-full h-px bg-operational-teal will-change-transform"
                 />
-                <span className="text-[12px] text-dark-muted">
-                  Zero platform commission during pilot
-                </span>
               </div>
             </div>
 
@@ -262,7 +256,7 @@ export function ClubPartnerStage() {
             <div className="lg:col-span-3 flex flex-col gap-8 lg:gap-12 text-left order-3">
               <div className="flex flex-col items-start gap-2">
                 <span className="corner-spec text-pure-alabaster">
-                  RUNS ALONGSIDE EXISTING CLUB SOFTWARE
+                  KEEP YOUR EXISTING SOFTWARE
                 </span>
                 <div
                   ref={(el) => {
@@ -270,14 +264,11 @@ export function ClubPartnerStage() {
                   }}
                   className="w-full h-px bg-warm-apricot will-change-transform"
                 />
-                <span className="text-[12px] text-dark-muted">
-                  Keep MyCourts or your current sheets
-                </span>
               </div>
 
               <div className="flex flex-col items-start gap-2">
                 <span className="corner-spec text-pure-alabaster">
-                  OPTIONAL CLOSED-LOOP CREDIT WALLETS
+                  OPTIONAL CLUB CREDIT WALLETS
                 </span>
                 <div
                   ref={(el) => {
@@ -285,61 +276,35 @@ export function ClubPartnerStage() {
                   }}
                   className="w-full h-px bg-operational-teal will-change-transform"
                 />
-                <span className="text-[12px] text-dark-muted tabular-nums">
-                  £0.00 marginal card fee on credit splits
-                </span>
               </div>
             </div>
           </div>
         </div>
 
         {/* Lower Editorial Split on Matte Obsidian */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end pt-12 border-t border-hairline-dark">
-          <div className="lg:col-span-7 flex flex-col gap-5">
-            <h2 className="text-[32px] sm:text-[42px] font-bold leading-[1.12] tracking-[-0.03em] text-pure-alabaster text-balance">
-              Turning quiet court hours packed without replacing your existing club software.
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end pt-10 border-t border-hairline-dark">
+          <div className="lg:col-span-7 flex flex-col gap-4">
+            <h2 className="text-[30px] sm:text-[42px] font-bold leading-[1.12] tracking-[-0.03em] text-pure-alabaster text-balance">
+              Fill empty court hours without replacing your club software.
             </h2>
-            <p className="text-[15px] sm:text-[16px] leading-[1.6] text-dark-muted max-w-prose">
-              Rally works like Uber Eats, Deliveroo, or Just Eat for UK racquet clubs. Keep MyCourts or your current reception setup, carve out quiet or visitor hours for Rally to fill, and receive guaranteed, pre-paid players straight onto a 30-second-synced multi-sport Day Sheet covering badminton, squash, tennis, table tennis, pickleball, and studios.
+            <p className="text-[15px] sm:text-[16px] leading-[1.55] text-dark-muted max-w-xl">
+              Rally works like Deliveroo for UK racquet clubs. Carve out quiet or visitor hours alongside MyCourts and receive pre-paid bookings onto one live multi-sport Day Sheet.
             </p>
           </div>
 
-          <div className="lg:col-span-5 flex flex-col lg:items-end gap-6">
-            <div className="w-full border-t border-hairline-dark pt-4 flex flex-col gap-3 text-[13px] tabular-nums">
-              <div className="flex items-center justify-between border-b border-hairline-dark pb-3">
-                <span className="text-dark-muted">Member CSV Verification</span>
-                <span className="text-pure-alabaster font-semibold">
-                  1 Account per Membership ID
-                </span>
-              </div>
-              <div className="flex items-center justify-between border-b border-hairline-dark pb-3">
-                <span className="text-dark-muted">Club Credit Fee Compression</span>
-                <span className="text-operational-teal font-semibold">
-                  ~3.5% toward ~1.9%
-                </span>
-              </div>
-              <div className="flex items-center justify-between">
-                <span className="text-dark-muted">Treasurer Accounting Exports</span>
-                <span className="text-pure-alabaster font-semibold">
-                  4 Ready CSV Reports
-                </span>
-              </div>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3">
-              <Link
-                href="/clubs"
-                className="inline-flex items-center justify-center rounded-full bg-pure-white/10 text-pure-white border border-hairline-dark px-6 py-3.5 text-[14px] font-semibold hover:bg-pure-white/15 transition-colors duration-150"
-              >
-                Explore Partner Economics
-              </Link>
-              <a
-                href="#founding-club-apply"
-                className="inline-flex items-center justify-center rounded-full bg-warm-apricot text-matte-obsidian px-7 py-3.5 text-[14px] font-bold hover:bg-warm-apricot-bright transition-colors duration-150"
-              >
-                Become a Founding Club
-              </a>
-            </div>
+          <div className="lg:col-span-5 flex flex-wrap lg:justify-end items-center gap-3">
+            <Link
+              href="/clubs"
+              className="inline-flex items-center justify-center rounded-full bg-pure-white/10 text-pure-white border border-hairline-dark px-6 py-3.5 text-[14px] font-semibold hover:bg-pure-white/15 transition-colors duration-150"
+            >
+              Partner Console and Economics
+            </Link>
+            <a
+              href="#founding-club-apply"
+              className="inline-flex items-center justify-center rounded-full bg-warm-apricot text-matte-obsidian px-7 py-3.5 text-[14px] font-bold hover:bg-warm-apricot-bright transition-colors duration-150"
+            >
+              Become a Founding Club
+            </a>
           </div>
         </div>
       </div>

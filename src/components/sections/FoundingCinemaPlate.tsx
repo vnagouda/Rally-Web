@@ -6,7 +6,7 @@ export function FoundingCinemaPlate() {
   return (
     <section
       id="founding-pilot"
-      className="relative w-full min-h-[72svh] sm:min-h-[78svh] bg-matte-obsidian text-pure-white flex flex-col justify-between overflow-hidden"
+      className="relative w-full min-h-[68svh] sm:min-h-[76svh] bg-matte-obsidian text-pure-white flex flex-col justify-between overflow-hidden"
     >
       {/* Full-bleed overhead indoor court video with photographic poster fallback */}
       <div className="absolute inset-0 z-0">
@@ -28,17 +28,16 @@ export function FoundingCinemaPlate() {
         className="absolute inset-0 z-10 cinema-gradient pointer-events-none"
       />
 
-      {/* Spacer pushing editorial typography to bottom-left */}
-      <div className="relative z-20 flex-1 min-h-[260px]" />
+      <div className="relative z-20 flex-1 min-h-[240px]" />
 
       {/* Pinned bottom-left Founding Club statement and 4-column hairline spec strip */}
       <div className="relative z-20 w-full max-w-[1280px] mx-auto px-5 sm:px-12 pb-12 sm:pb-16 flex flex-col gap-8">
-        <div className="max-w-3xl flex flex-col gap-4">
+        <div className="max-w-3xl flex flex-col gap-3">
           <h2 className="text-[32px] sm:text-[44px] font-bold leading-[1.1] tracking-[-0.03em] text-pure-white text-balance">
             Now onboarding our first Founding UK Partner Clubs.
           </h2>
-          <p className="text-[15px] sm:text-[17px] leading-[1.55] text-pure-alabaster/80 max-w-2xl">
-            Every core workflow is built and ready to demonstrate: live multi-sport Day Sheet, Reception Desk walk-ins, one-click recurring court blocks with automatic 100% player refunds, and direct Stripe Connect Standard payouts.
+          <p className="text-[15px] sm:text-[17px] leading-[1.55] text-pure-alabaster/80 max-w-xl">
+            Built and ready to demo live: player booking app, automatic cost splitting, and the complete Partner Console.
           </p>
         </div>
 
@@ -46,7 +45,7 @@ export function FoundingCinemaPlate() {
         <div className="w-full border-t border-pure-white/20 pt-5 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           <div className="flex flex-col gap-1">
             <span className="corner-spec text-pure-alabaster/65">
-              FOUNDING PILOT FEE
+              FOUNDING PILOT
             </span>
             <span className="text-[15px] font-semibold text-pure-white tabular-nums">
               £0.00 Platform Fee
@@ -55,19 +54,19 @@ export function FoundingCinemaPlate() {
 
           <div className="flex flex-col gap-1">
             <span className="corner-spec text-pure-alabaster/65">
-              TYPICAL UK MODEL
+              SETTLEMENT
             </span>
             <span className="text-[15px] font-semibold text-pure-white tabular-nums">
-              £10.00 Member / £26.00 Visitor
+              100% Direct Stripe
             </span>
           </div>
 
           <div className="flex flex-col gap-1">
             <span className="corner-spec text-pure-alabaster/65">
-              UK SLOT DURATIONS
+              EXISTING SYSTEM
             </span>
-            <span className="text-[15px] font-semibold text-pure-white tabular-nums">
-              40, 60, 90, 120 Minutes
+            <span className="text-[15px] font-semibold text-pure-white">
+              Zero Software Switch
             </span>
           </div>
 
@@ -76,7 +75,7 @@ export function FoundingCinemaPlate() {
               DOUBLE BOOKINGS
             </span>
             <span className="text-[15px] font-semibold text-pure-white">
-              Zero (10-Minute Atomic Hold)
+              Zero
             </span>
           </div>
         </div>

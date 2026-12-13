@@ -11,32 +11,22 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Can someone open a game without a booked court?",
     answer:
-      "No. Every open game on Rally sits on a paid, confirmed court booking locked with a ten-minute atomic checkout hold, plus a five-minute 3DS verification extension. That removes ghost games and double bookings from day one.",
+      "No. Every open game sits on a paid, confirmed court booking locked with a ten-minute checkout hold, preventing ghost games and double bookings.",
   },
   {
-    question: "Do clubs have to replace software like MyCourts to join Rally?",
+    question: "Do clubs need to replace MyCourts or existing software?",
     answer:
-      "No. Rally plugs in alongside your existing booking system, much like Deliveroo or Uber Eats does for restaurants. Clubs carve out selected quiet or visitor hours for Rally to fill and manage incoming pre-paid bookings from the Partner Console.",
+      "No. Clubs keep their current booking system, carve out quiet or visitor hours for Rally to fill, and manage incoming pre-paid bookings in the Partner Console.",
   },
   {
-    question: "How does automatic cost splitting and host reimbursement work?",
+    question: "How does automatic cost splitting work?",
     answer:
-      "The host pays upfront to lock the court slot, for example £26.00 for a typical UK visitor hour or £10.00 for a member hour. Joining players pay their exact share in-app before their spot is confirmed. At the club drop-out cutoff (2, 6, 12, 24, or 48 hours before start), Rally reimburses collected joiner shares automatically back to the host card or Club Credit Wallet.",
+      "The host locks the court upfront and joiners pay their share in-app before their spot is confirmed. At the club drop-out cutoff, Rally reimburses collected shares back to the host automatically.",
   },
   {
-    question: "How do optional closed-loop Club Credit Wallets reduce card fees?",
+    question: "How do clubs reduce card processing fees?",
     answer:
-      "Club Credit Wallets are club-specific, non-transferable, and never cross-club e-money. When regular players top up £50.00 once instead of paying per booking, effective card processing fees compress from roughly 3.5% on a £10.00 booking toward roughly 1.9% on a £50.00 top-up, with £0.00 marginal card fee on credit bookings, splits, and refunds.",
-  },
-  {
-    question: "Are skill levels and attendance reliability combined into one score?",
-    answer:
-      "No, they are kept strictly separate. Players match on the 1 to 7 UK Club Skill Scale (Level 1 Complete Beginner through Level 7 County/Pro), where a Bayesian Community Level activates after three or more peer ratings with recency decay. Reliability Score is tracked independently across the last 20 games, and no-shows require strict greater-than-50% majority confirmation.",
-  },
-  {
-    question: "How does Rally handle 18+ safety, privacy, and UK GDPR compliance?",
-    answer:
-      "Rally enforces a mandatory 18+ age gate across the UK. Public player profiles display first name and last initial only, game chat runs automated PII filtering, notifications respect UK quiet hours from 22:00 to 07:00, and every member has self-service UK GDPR data export and account deletion.",
+      "Optional closed-loop Club Credit Wallets let regular players top up once (for example £50.00), reducing card fees from roughly 3.5% toward 1.9% with £0.00 marginal fee on credit bookings and splits.",
   },
 ];
 
