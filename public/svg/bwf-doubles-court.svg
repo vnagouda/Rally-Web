@@ -1,0 +1,55 @@
+<svg
+  id="rally-bwf-court"
+  viewBox="0 0 720 355"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-label="Top-down architectural badminton doubles court showing four-way automatic cost splitting"
+>
+  <rect id="court-outer" x="25" y="25" width="670" height="305" stroke="#111113" stroke-width="1.5" />
+  <rect id="court-lock-apricot" x="25" y="25" width="670" height="305" stroke="#EA580C" stroke-width="2.25" />
+
+  <g id="court-interior-lines" stroke="#111113" stroke-opacity="0.3" stroke-width="1">
+    <line x1="25" y1="48" x2="695" y2="48" />
+    <line x1="25" y1="307" x2="695" y2="307" />
+    <line x1="63" y1="25" x2="63" y2="330" />
+    <line x1="657" y1="25" x2="657" y2="330" />
+    <line x1="261" y1="25" x2="261" y2="330" />
+    <line x1="459" y1="25" x2="459" y2="330" />
+    <line x1="25" y1="177.5" x2="261" y2="177.5" />
+    <line x1="459" y1="177.5" x2="695" y2="177.5" />
+  </g>
+
+  <line id="court-net" x1="360" y1="14" x2="360" y2="341" stroke="#111113" stroke-width="2" stroke-dasharray="4 4" />
+
+  <path id="path-p1" d="M 40,20 Q 110,45 162,112" stroke="none" fill="none" />
+  <path id="path-p2" d="M 40,335 Q 105,305 162,243" stroke="none" fill="none" />
+  <path id="path-p3" d="M 680,20 Q 615,45 558,112" stroke="none" fill="none" />
+  <path id="path-p4" d="M 680,335 Q 615,305 558,243" stroke="none" fill="none" />
+
+  <g id="reimbursement-arcs" stroke="#EA580C" stroke-width="1.5" stroke-linecap="round">
+    <path id="reimburse-p2" d="M 162,243 Q 118,177.5 162,112" />
+    <path id="reimburse-p3" d="M 558,112 Q 360,52 162,112" />
+    <path id="reimburse-p4" d="M 558,243 Q 360,120 162,112" />
+  </g>
+
+  <g id="player-tokens">
+    <g id="token-p1" transform="translate(162, 112)">
+      <circle r="16" fill="#18181B" />
+      <circle r="22" stroke="#EA580C" stroke-width="1.25" stroke-opacity="0.7" />
+      <text x="0" y="4" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="10" font-weight="700">H</text>
+    </g>
+    <g id="token-p2" transform="translate(162, 243)">
+      <circle r="15" fill="#FFFFFF" stroke="#111113" stroke-width="1.5" />
+      <text x="0" y="4" text-anchor="middle" fill="#111113" font-family="Manrope, sans-serif" font-size="10" font-weight="700">P2</text>
+    </g>
+    <g id="token-p3" transform="translate(558, 112)">
+      <circle r="15" fill="#FFFFFF" stroke="#111113" stroke-width="1.5" />
+      <text x="0" y="4" text-anchor="middle" fill="#111113" font-family="Manrope, sans-serif" font-size="10" font-weight="700">P3</text>
+    </g>
+    <g id="token-p4" transform="translate(558, 243)">
+      <circle r="15" fill="#FFFFFF" stroke="#111113" stroke-width="1.5" />
+      <text x="0" y="4" text-anchor="middle" fill="#111113" font-family="Manrope, sans-serif" font-size="10" font-weight="700">P4</text>
+    </g>
+  </g>
+</svg>
