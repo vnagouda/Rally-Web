@@ -226,7 +226,7 @@ export function HeroInteractivePhone() {
         <div className={isRestingUpright ? "animate-hero-float" : ""}>
           {/* True-to-scale iPhone 16 Pro 3D Assembly (72:148 aspect ratio) */}
           <div
-            className="preserve-3d relative h-[clamp(330px,53svh,460px)] sm:h-[clamp(365px,58svh,504px)] aspect-[72/148] min-w-[180px] sm:min-w-[190px] will-change-transform"
+            className="preserve-3d relative h-[clamp(290px,46svh,420px)] sm:h-[clamp(320px,50svh,464px)] aspect-[72/148] min-w-[164px] sm:min-w-[178px] will-change-transform"
             style={{
               transform: `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`,
               transition: isTweening

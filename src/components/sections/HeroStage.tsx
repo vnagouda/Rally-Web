@@ -182,22 +182,26 @@ export function HeroStage() {
         </div>
       </div>
 
-      {/* Central Architectural Stage: Full RALLY wordmark clearly legible above + natural-proportioned 360° rotatable titanium iPhone */}
-      <div className="relative flex-1 w-full flex flex-col items-center justify-center min-h-0">
-        {/* Layer z-10: Monumental edge-to-edge Manrope ExtraBold RALLY fully visible */}
-        <div className="relative z-10 w-full flex items-center justify-center select-none pointer-events-none -mb-[3.5svh] sm:-mb-[6svh]">
+      {/* Central Architectural Stage: Monumental RALLY + Centrepiece Tagline + 360° Titanium iPhone */}
+      <div className="relative flex-1 w-full flex flex-col items-center justify-center min-h-0 gap-2 sm:gap-3">
+        {/* Layer z-10: Monumental Manrope ExtraBold RALLY */}
+        <div className="relative z-10 w-full flex flex-col items-center justify-center select-none pointer-events-none text-center">
           <h1
             ref={wordmarkRef}
             className="hero-wordmark text-matte-obsidian text-center w-full will-change-transform"
           >
             RALLY
           </h1>
+          <p className="mt-2 sm:mt-3 text-[22px] sm:text-[32px] lg:text-[40px] font-extrabold leading-[1.08] tracking-[-0.032em] text-matte-obsidian text-balance px-2">
+            Turning quiet hours{" "}
+            <span className="text-warm-apricot">packed.</span>
+          </p>
         </div>
 
         {/* Layer z-20: Natural-proportioned 360° Spinnable & Flippable Titanium iPhone */}
         <div
           ref={phoneStageRef}
-          className="relative z-20 flex flex-col items-center justify-center"
+          className="relative z-20 flex flex-col items-center justify-center mt-1 sm:mt-2"
         >
           <HeroInteractivePhone />
         </div>
@@ -206,7 +210,7 @@ export function HeroStage() {
       {/* Bottom Corner Specs (z-30, pinned cleanly clear of the bottom dock) */}
       <div className="hidden md:block absolute bottom-7 left-5 sm:left-12 z-30 pointer-events-none">
         <p className="corner-spec text-matte-obsidian">
-          TURNING QUIET HOURS PACKED
+          BOOK CONFIRMED COURTS
         </p>
         <p className="corner-spec text-secondary-zinc tabular-nums">
           SPLIT £26.00 FOUR WAYS AUTOMATICALLY

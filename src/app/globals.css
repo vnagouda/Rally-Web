@@ -48,12 +48,12 @@
   font-feature-settings: "tnum" 1;
 }
 
-/* Monumental editorial typography — scales smoothly with both width and viewport height so RALLY is never clipped */
+/* Monumental editorial typography — scales smoothly with both width and viewport height so RALLY, tagline, and phone all breathe */
 .hero-wordmark {
   font-family: var(--font-manrope), "Manrope", sans-serif;
   font-weight: 800;
-  font-size: clamp(62px, min(19.5vw, 25svh), 268px);
-  line-height: 0.84;
+  font-size: clamp(56px, min(17.5vw, 20.5svh), 236px);
+  line-height: 0.85;
   letter-spacing: -0.042em;
 }
 
