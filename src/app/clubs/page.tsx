@@ -52,7 +52,7 @@ export default function ClubsPage() {
       {/* Section 1: Matte Obsidian Editorial Hero */}
       <section
         id="clubs-hero"
-        className="relative w-full min-h-[88svh] bg-matte-obsidian text-pure-alabaster overflow-hidden flex flex-col justify-between px-5 sm:px-12 pt-7 sm:pt-9 pb-14 sm:pb-16"
+        className="relative w-full bg-matte-obsidian text-pure-alabaster overflow-hidden flex flex-col px-5 sm:px-12 pt-6 sm:pt-8 pb-16 sm:pb-24 gap-10 sm:gap-14"
       >
         {/* Top Corner Specs */}
         <div className="relative z-30 w-full max-w-[1280px] mx-auto flex items-center sm:items-start justify-between gap-3">
@@ -73,55 +73,43 @@ export default function ClubsPage() {
           </div>
         </div>
 
-        {/* Giant Background PARTNER Wordmark + Architectural Plate + Floating Tablet */}
-        <div className="relative z-10 w-full max-w-[1280px] mx-auto my-6 sm:my-8 flex flex-col items-center justify-center">
-          <div
-            aria-hidden="true"
-            className="partner-bg-wordmark w-full text-center select-none pointer-events-none"
-          >
-            PARTNER
-          </div>
-
-          <div className="relative w-full max-w-5xl -mt-4 sm:-mt-12 rounded-2xl overflow-hidden border border-hairline-dark bg-dark-surface-container min-h-[340px] sm:min-h-[430px] flex items-center justify-center p-3 sm:p-10">
-            <img
-              src={assetPath("/media/quiet-hours-packed.jpg")}
-              alt="Four adult players completing a badminton doubles rally inside a UK club hall"
-              className="absolute inset-0 w-full h-full object-cover opacity-55"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute inset-0 hero-scrim pointer-events-none"
-            />
-
-            {/* Grounded Floating iPad Pro showing Partner Day Sheet */}
-            <div className="relative z-20 w-full max-w-[580px]">
-              <div className="hardware-ipad w-full min-h-[320px] sm:min-h-0 sm:aspect-[4/3] bg-matte-obsidian p-2.5 sm:p-3 border border-hairline-dark flex">
-                <div className="w-full flex-1 hardware-ipad-screen overflow-hidden border border-hairline-dark">
-                  <PartnerConsolePreview activeView="daysheet" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Bottom-Left Headline, Operational Subcopy & Primary Warm Apricot CTA */}
-        <div className="relative z-30 w-full max-w-[1280px] mx-auto pt-4 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
-          <div className="flex flex-col gap-4 max-w-3xl">
-            <h1 className="text-[34px] sm:text-[48px] font-bold leading-[1.08] tracking-[-0.032em] text-pure-white text-balance">
-              Turning quiet court hours packed without replacing your club software.
-            </h1>
-            <p className="text-[15px] sm:text-[17px] leading-[1.55] text-dark-muted max-w-2xl">
-              Rally plugs into carved-out quiet or visitor slots alongside MyCourts or your existing reception sheets. Keep full control over member pricing, cancellation cutoffs, and 100% direct Stripe Connect payouts into your club bank account.
-            </p>
-          </div>
-
-          <div className="flex items-center gap-3 shrink-0">
+        {/* Slogan Front and Centre at the Top */}
+        <div className="relative z-20 w-full max-w-[1280px] mx-auto flex flex-col items-center text-center gap-5 pt-2 sm:pt-4">
+          <h1 className="text-[38px] sm:text-[58px] lg:text-[72px] font-extrabold leading-[1.03] tracking-[-0.036em] text-pure-white text-balance max-w-4xl">
+            Turning quiet hours{" "}
+            <span className="text-warm-apricot">packed.</span>
+          </h1>
+          <p className="text-[15px] sm:text-[18px] leading-[1.55] text-dark-muted max-w-xl">
+            Fill empty club courts with guaranteed, pre-paid players without replacing your existing software.
+          </p>
+          <div className="pt-1">
             <a
               href="#pilot-request"
               className="inline-flex items-center justify-center rounded-full bg-warm-apricot text-matte-obsidian px-7 py-3.5 text-[14px] font-bold hover:bg-warm-apricot-bright transition-colors duration-150"
             >
               Apply as a Founding Club
             </a>
+          </div>
+        </div>
+
+        {/* Clean Architectural Plate + Uncluttered Floating Tablet Below */}
+        <div className="relative z-10 w-full max-w-[1040px] mx-auto rounded-2xl overflow-hidden border border-hairline-dark bg-dark-surface-container min-h-[320px] sm:min-h-[420px] flex items-center justify-center p-4 sm:p-10">
+          <img
+            src={assetPath("/media/quiet-hours-packed.jpg")}
+            alt="Four adult players completing a badminton doubles rally inside a UK club hall"
+            className="absolute inset-0 w-full h-full object-cover opacity-50"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 hero-scrim pointer-events-none"
+          />
+
+          <div className="relative z-20 w-full max-w-[540px]">
+            <div className="hardware-ipad w-full min-h-[300px] sm:min-h-0 sm:aspect-[4/3] bg-matte-obsidian p-2.5 sm:p-3 border border-hairline-dark flex">
+              <div className="w-full flex-1 hardware-ipad-screen overflow-hidden border border-hairline-dark">
+                <PartnerConsolePreview activeView="daysheet" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
